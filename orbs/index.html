@@ -6,8 +6,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>orbs</title>
   </head>
-  <body>
-    <div id="app"></div>
+    <div class= sidebar>
+      <div class = "player">
+        <button class = "switch" id = "back">
+          <i class="fa-solid fa-backward"></i>
+        </button>
+        <button class = "play" id = "play">
+          <i class="fa-solid fa-play"></i>
+        </button>
+        <button class = "switch" id = "front">
+          <i class="fa-solid fa-forward"></i>
+        </button>
+      </div>
+    </div>
+
+    <section class="content">
+      <button id = "appearance">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+      <form action="submit">
+        <label for="add">Add Song</label>
+        <input type="file" name = "add" id="song">
+        <button>Sumbit</button>
+      </form>
+      <div class = "songList">
+        <ol></ol>
+      </div>
+      <audio src=""></audio>
+    </section>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

@@ -1,3 +1,59 @@
+body, html, * {
+  font-size: 10px;
+}
+
+body {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--primary);
+}
+
+:root {
+  --red: #691b29;
+  --light-red: #97365f;
+  --yellow: #fdd6a3;
+  --dark-yellow: #f1b96e;
+  --primary: var(--red);
+  --secondary: var(--light-red);
+}
+
+.light {
+  --primary: var(--yellow);
+  --secondary: var(--dark-yellow);
+}
+
+.dark {
+  --primary: var(--red);
+  --secondary: var(--light-red);
+}
+
+.player {
+  display: flex;
+  height: 10rem;
+  width: 20rem;
+  background-color: var(--secondary);
+}
+
+.play {
+  background-color: white;
+  width: 2rem;
+  height: 2rem;
+}
+
+.switch {
+  background-color: white;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+
+
+.songList {
+  width: 20rem;
+  height: 50rem;
+  background-color: var(--secondary)
+}
+
 /* :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -294,7 +350,3 @@ code {
     border-right-color: var(--border);
   }
 } */
-
-body {
-  background-color: red;
-}

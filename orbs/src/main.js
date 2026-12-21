@@ -1,10 +1,55 @@
-import './style.css'
+import './style.css';
+import "@fortawesome/fontawesome-free/css/all.min.css";
 /* import heroImg from './assets/hero.png'
 import javascriptLogo from './assets/javascript.svg'
 import viteLogo from './assets/vite.svg'
 import { setupCounter } from './counter.js' */
 
-document.querySelector('#app').innerHTML = `
+let songs = [];
+const currentSong = document.querySelector("audio");
+/* document.querySelector("#lalala").addEventListener("click", function () {
+  song.play();
+}); */
+
+function swap(current) {
+  let button = document.querySelector("#appearance")
+  if (current.classList.contains("light")) {
+      console.log("light");
+      current.classList.remove("light");
+      current.classList.add("dark");
+      /* button.classList.remove("fa-solid fa-moon")
+      button.classList.add("fa-solid fa-sun") */
+  } else {
+      console.log("dark");
+      current.classList.remove("dark");
+      current.classList.add("light");
+  };
+}
+
+document.querySelector("#appearance").addEventListener("click", function() {
+    swap(document.querySelector("body"));
+})
+
+document.querySelector("form").addEventListener("submit", function (event) {
+  event.preventDefault();
+  let songFile = document.querySelector("#song").files[0];
+  let songURL = URL.createObjectURL(songFile);
+  console.log(songURL);
+  currentSong.src = songURL;
+  songs.push(songURL)
+  console.log(songs);
+  document.querySelector("ol").insertAdjacentHTML(
+    "beforeend",
+    `<li>${songURL}</li>`
+  )
+})
+
+document.querySelector("#play").addEventListener("click", function () {
+  currentSong.play()
+});
+
+
+/* document.querySelector('#app').innerHTML = `
 <section id="center">
   <div class="hero">
     <img src="${heroImg}" class="base" width="170" height="179">
@@ -58,3 +103,4 @@ document.querySelector('#app').innerHTML = `
 `
 
 setupCounter(document.querySelector('#counter'))
+ */
