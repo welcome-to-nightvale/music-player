@@ -29,28 +29,33 @@ body {
 
 .player {
   display: flex;
+  flex-direction: column;
   height: 10rem;
   width: 20rem;
   background-color: var(--secondary);
+}
+
+.buttons {
+  display: flex;
 }
 
 .play {
   background-color: white;
   width: 2rem;
   height: 2rem;
+  margin: 1rem;
 }
 
 .switch {
   background-color: white;
   width: 1.5rem;
   height: 1.5rem;
+  margin: 1rem;
 }
-
-
 
 .songList {
   width: 20rem;
-  height: 50rem;
+  height: 30rem;
   background-color: var(--secondary)
 }
 

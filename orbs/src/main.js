@@ -1,5 +1,6 @@
 import './style.css';
 import "@fortawesome/fontawesome-free/css/all.min.css";
+//npm i --save @fortawesome/fontawesome-free
 /* import heroImg from './assets/hero.png'
 import javascriptLogo from './assets/javascript.svg'
 import viteLogo from './assets/vite.svg'
@@ -12,7 +13,7 @@ const currentSong = document.querySelector("audio");
 }); */
 
 function swap(current) {
-  let button = document.querySelector("#appearance")
+  //let button = document.querySelector("#appearance")
   if (current.classList.contains("light")) {
       console.log("light");
       current.classList.remove("light");
@@ -48,6 +49,9 @@ document.querySelector("#play").addEventListener("click", function () {
   currentSong.play()
 });
 
+document.querySelector("#back").addEventListener("click", function(){
+  songs.find((song) => )
+})
 
 /* document.querySelector('#app').innerHTML = `
 <section id="center">
