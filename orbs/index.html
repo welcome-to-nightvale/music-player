@@ -7,7 +7,7 @@
     <title>orbs</title>
   </head>
     <div class = "player">
-      <h2>Nothing playing yet...</h2>
+      <h2 id = "displayCurrent">Nothing playing yet...</h2>
       <div class = "buttons">
         <button class = "switch" id = "back">
           <i class="fa-solid fa-backward"></i>
@@ -26,9 +26,13 @@
         <i class="fa-solid fa-moon"></i>
       </button>
 
-      <form action="submit">
-        <label for="add">Add Song</label>
-        <input type="file" name = "add" id="song">
+      <form action="submit" class= "submission">
+        <label for="file">Add File</label>
+        <input type="file" name = "file" id="songFile">
+
+        <label for="title">Song Name:</label>
+        <input type="text" name = "title" id="songName">
+
         <button>Sumbit</button>
       </form>
       <div class = "songList">

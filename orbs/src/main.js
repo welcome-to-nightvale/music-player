@@ -6,8 +6,8 @@ import javascriptLogo from './assets/javascript.svg'
 import viteLogo from './assets/vite.svg'
 import { setupCounter } from './counter.js' */
 
-let songs = [];
-const currentSong = document.querySelector("audio");
+let songs = {};
+let currentSong = document.querySelector("audio");
 /* document.querySelector("#lalala").addEventListener("click", function () {
   song.play();
 }); */
@@ -33,16 +33,18 @@ document.querySelector("#appearance").addEventListener("click", function() {
 
 document.querySelector("form").addEventListener("submit", function (event) {
   event.preventDefault();
-  let songFile = document.querySelector("#song").files[0];
+  let songFile = document.querySelector("#songFile").files[0];
   let songURL = URL.createObjectURL(songFile);
+  let songName = document.querySelector("#songName").value
   console.log(songURL);
   currentSong.src = songURL;
-  songs.push(songURL)
+  songs[songName] = songURL; 
   console.log(songs);
   document.querySelector("ol").insertAdjacentHTML(
     "beforeend",
-    `<li>${songURL}</li>`
+    `<li>${songName}</li>`
   )
+  document.querySelector("#displayCurrent").textContent = songName;
 })
 
 document.querySelector("#play").addEventListener("click", function () {
@@ -50,7 +52,7 @@ document.querySelector("#play").addEventListener("click", function () {
 });
 
 document.querySelector("#back").addEventListener("click", function(){
-  songs.find((song) => )
+  
 })
 
 /* document.querySelector('#app').innerHTML = `

@@ -53,6 +53,11 @@ body {
   margin: 1rem;
 }
 
+.submission {
+  display: flex;
+  flex-direction: column;
+}
+
 .songList {
   width: 20rem;
   height: 30rem;
